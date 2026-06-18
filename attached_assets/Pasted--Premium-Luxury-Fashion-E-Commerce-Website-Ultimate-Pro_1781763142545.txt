@@ -1,0 +1,410 @@
+# Premium Luxury Fashion E-Commerce Website (Ultimate Prompt)
+
+Create a **world-class luxury fashion e-commerce website** using **Django (Python), HTML5, CSS3, Vanilla JavaScript, Django Templates, SQLite/PostgreSQL** with a design and user experience comparable to premium fashion houses while remaining completely original.
+
+---
+
+# Design Philosophy
+
+The website must feel:
+
+* Elegant
+* Minimalist
+* Premium
+* Sophisticated
+* Cinematic
+* High-end
+
+### Color Palette
+
+Use an exclusive luxury palette:
+
+* Deep Black (#0D0D0D)
+* Pure White (#FFFFFF)
+* Soft Ivory (#F7F7F5)
+* Champagne Gold (#D4AF37)
+* Matte Gold (#B89B5E)
+
+Gold should be used only as an accent for buttons, hover states, borders, icons, and highlights. The interface should remain predominantly black and white.
+
+---
+
+# Professional UI / UX
+
+The website should feel like it was designed by a top luxury agency.
+
+Use:
+
+* Perfect spacing system
+* Large elegant typography
+* Smooth page transitions
+* Premium micro-interactions
+* Soft glassmorphism effects
+* Frosted navigation
+* Blur effects
+* Soft shadows
+* Rounded corners
+* High-quality animations
+* Seamless navigation
+* Cinematic scrolling
+
+Every section should have breathing space and a luxurious visual hierarchy.
+
+---
+
+# Professional Animations
+
+Implement advanced, production-quality animations.
+
+### Page Load
+
+* Elegant fade-in sequence
+* Hero content reveal
+* Staggered text animation
+* Smooth image appearance
+
+### Scroll Animations
+
+* Fade Up
+* Fade Left
+* Fade Right
+* Scale In
+* Blur Reveal
+* Mask Reveal
+* Text Reveal
+
+Elements should animate only once when entering the viewport.
+
+---
+
+### Hero Section
+
+Create a cinematic fullscreen hero.
+
+Include:
+
+* Smooth parallax movement
+* Floating luxury particles (very subtle)
+* Slow background zoom effect
+* Animated headline
+* Animated CTA button
+* Elegant scroll indicator
+
+---
+
+### Product Cards
+
+Hover interactions should include:
+
+* Smooth image zoom
+* Gold border animation
+* Shadow expansion
+* Button appearance
+* Overlay fade
+* Luxury lift effect
+
+Animation duration should feel smooth and premium.
+
+---
+
+### Buttons
+
+Buttons should have:
+
+* Gold glow on hover
+* Ripple effect
+* Smooth scaling
+* Elegant transitions
+* Premium hover movement
+
+---
+
+### Navigation
+
+Fixed transparent navbar.
+
+When scrolling:
+
+* Background blur
+* Glassmorphism effect
+* Soft shadow
+* Logo animation
+* Link underline animation
+* Smooth active state indicator
+
+---
+
+### Product Gallery
+
+Images should include:
+
+* Fade transitions
+* Zoom on hover
+* Fullscreen viewer
+* Thumbnail animations
+* Smooth switching
+
+---
+
+### Shopping Cart
+
+Opening cart:
+
+* Slide animation
+* Background blur
+* Smooth product appearance
+* Animated quantity update
+
+---
+
+### Search
+
+Luxury animated search overlay.
+
+Features:
+
+* Fullscreen search
+* Instant suggestions
+* Smooth appearance
+* Elegant close animation
+
+---
+
+### Forms
+
+Inputs should have:
+
+* Animated floating labels
+* Gold focus border
+* Smooth transitions
+* Elegant validation effects
+* Success animation
+
+---
+
+# Dark / Light Theme
+
+Create an advanced theme system.
+
+### Dark Mode
+
+* Deep Black
+* White typography
+* Matte Gold accents
+* Glass effects
+* Luxury shadows
+
+### Light Mode
+
+* Soft White
+* Ivory backgrounds
+* Black typography
+* Champagne Gold accents
+
+Theme switching should animate smoothly and be saved using LocalStorage and user preferences.
+
+---
+
+# Product Presentation
+
+Each product should have:
+
+* Multiple high-quality fashion images
+* Size selection
+* Color selection
+* Material information
+* Care instructions
+* Product code
+* Rating
+* Reviews
+* Related products
+
+---
+
+# Product Images
+
+Every product should include professional editorial-style fashion photography.
+
+Gallery features:
+
+* Thumbnail navigation
+* Zoom
+* Fullscreen mode
+* Smooth transitions
+* Lazy loading
+* Optimized performance
+
+---
+
+# Shopping Experience
+
+Support:
+
+* Add to Cart
+* Buy Now
+* Wishlist
+* Recently Viewed
+* Product Comparison
+
+Cart updates should happen instantly using AJAX without refreshing the page.
+
+---
+
+# Search & Filtering
+
+Search by:
+
+* Product name
+* Category
+* Collection
+* Material
+* Size
+* Color
+* Tags
+
+Filters:
+
+* Size
+* Price
+* Color
+* Rating
+* Availability
+* New Collection
+* Best Sellers
+
+---
+
+# Authentication
+
+Implement Django Authentication:
+
+* Register
+* Login
+* Logout
+* Forgot Password
+* Change Password
+* Profile Editing
+
+---
+
+# User Dashboard
+
+Each user should have:
+
+* Profile
+* Avatar
+* Order History
+* Purchase History
+* Wishlist
+* Saved Addresses
+* Recently Viewed
+* Preferred Theme
+* Personal Information
+
+All information must be stored in the database.
+
+---
+
+# Database
+
+Create a complete relational database for:
+
+* Users
+* Profiles
+* Products
+* Categories
+* Collections
+* Product Images
+* Sizes
+* Colors
+* Inventory
+* Wishlist
+* Shopping Cart
+* Orders
+* Order Items
+* Reviews
+* Contact Messages
+* Newsletter Subscribers
+
+---
+
+# Django Admin
+
+Create a fully customized admin panel where administrators can:
+
+✔ Add products
+
+✔ Upload multiple product images
+
+✔ Manage inventory
+
+✔ Manage colors and sizes
+
+✔ View registered users
+
+✔ View purchase history
+
+✔ Manage orders
+
+✔ Update order status
+
+✔ Manage collections
+
+✔ Manage discounts
+
+✔ Manage contact messages
+
+---
+
+# Responsiveness
+
+The website must be perfectly optimized for:
+
+* Mobile
+* Tablet
+* Laptop
+* Desktop
+* Ultra-wide screens
+
+No layout shifts or broken elements.
+
+---
+
+# Performance
+
+Implement:
+
+* Lazy loading
+* Optimized images
+* Minified assets
+* Smooth rendering
+* Fast page loading
+* Efficient JavaScript
+
+---
+
+# Demo Store
+
+Generate a complete demo database containing:
+
+* 100 fashion products
+* 30 accessories
+* 20 handbags
+* 20 shoes
+* 15 jewelry products
+
+Each product must include:
+
+* Professional images
+* Price
+* Description
+* Multiple colors
+* Multiple sizes
+* Ratings
+* Stock quantity
+
+---
+
+# Final Goal
+
+The final project should look like a **premium luxury fashion platform built by a professional design agency**, featuring cinematic animations, flawless responsiveness, elegant black, white, and gold aesthetics, polished micro-interactions, advanced Django architecture, authentication, shopping cart, wishlist, search, purchase history, admin dashboard, persistent database, and a complete online shopping experience ready for further production development.

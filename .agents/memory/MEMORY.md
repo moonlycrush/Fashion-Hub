@@ -1,0 +1,1 @@
+- [LUXE project setup](luxe-project.md) — generated hook names differ from intuition; always check api.ts for exact names before using in pages.

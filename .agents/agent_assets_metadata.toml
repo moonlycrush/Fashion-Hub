@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "S8nSXuDSLRNCZTznZWcVE"
+uri = "file://artifacts/luxe-store/public/images/hero.png"
+type = "image"
+title = "Hero cinematic luxury fashion"
+
+[[generated]]
+id = "5A5rzvNEM1MK8RyzMpovM"
+uri = "file://artifacts/luxe-store/public/images/collection-apparel.png"
+type = "image"
+title = "Luxury apparel editorial"
+
+[[generated]]
+id = "fxch5GHhBSKOWPboHRYuJ"
+uri = "file://artifacts/luxe-store/public/images/collection-accessories.png"
+type = "image"
+title = "Luxury accessories editorial"
+
+[[generated]]
+id = "Yt-hoogVQAELYYm_x4PHA"
+uri = "file://artifacts/luxe-store/public/images/auth-bg.png"
+type = "image"
+title = "Luxury auth side panel"
